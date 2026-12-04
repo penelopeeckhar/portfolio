@@ -774,7 +774,7 @@
   </div>
 
   <div class="filter-bar">
-    <button class="filter-btn active" onclick="filterProjects('all', this)">All (19)</button>
+    <button class="filter-btn active" onclick="filterProjects('all', this)">All (20)</button>
     <button class="filter-btn" onclick="filterProjects('security', this)">&#128274; Cybersecurity</button>
     <button class="filter-btn" onclick="filterProjects('dev', this)">&#128187; Development</button>
     <button class="filter-btn" onclick="filterProjects('cloud', this)">&#9729;&#65039; Cloud &amp; Infra</button>
@@ -870,10 +870,35 @@
             View Demo</button>
         </div>
       </div>
-      <!-- 04 — MedSecureGateway -->
+      <!-- 04 — archi-guard -->
       <div class="proj-card reveal" data-cat="security">
         <div class="proj-header">
           <span class="proj-num">04</span>
+          <span class="proj-type type-security">Cybersecurity</span>
+        </div>
+        <div class="proj-title">archi-guard — AI Security Architecture Review Agent</div>
+        <div class="proj-desc">AI agent that reviews an architecture description (free text, flow table or C4 /
+          Structurizr model) against 51 security controls drawn from 9 frameworks (OWASP, CIS, ISO 27001, NIS2,
+          GDPR, MITRE ATLAS). A multi-agent pipeline with hybrid BM25 + embeddings retrieval (RAG) produces
+          verdicts backed by quoted evidence, review questions and alternatives with trade-offs, exported to
+          Markdown, HTML, PDF or JSON. The LLM mode rejects any evidence not found word for word in the document,
+          and the final decision stays with the architect. Pure Python, 32 unit tests.</div>
+        <div class="proj-tags">
+          <span class="tag">Security Architecture</span>
+          <span class="tag p">AI Agents / RAG</span>
+          <span class="tag b">Python</span>
+          <span class="tag g">OWASP / ISO 27001</span>
+          <span class="tag">NIS2 / GDPR</span>
+        </div>
+        <div class="proj-actions">
+          <a href="https://github.com/penelopeeckhar/archi-guard" target="_blank" class="proj-link">View on GitHub →</a>
+        </div>
+      </div>
+
+      <!-- 05 — MedSecureGateway -->
+      <div class="proj-card reveal" data-cat="security">
+        <div class="proj-header">
+          <span class="proj-num">05</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">MedSecureGateway — Email Security Gateway for Healthcare</div>
@@ -900,10 +925,10 @@
         </div>
       </div>
 
-      <!-- 05 — MITRE ATT&CK Simulation Platform -->
+      <!-- 06 — MITRE ATT&CK Simulation Platform -->
       <div class="proj-card reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">05</span>
+          <span class="proj-num">06</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">MITRE ATT&amp;CK Simulation Platform</div>
@@ -927,10 +952,10 @@
         </div>
       </div>
 
-      <!-- 06 — VADTD Fan Site -->
+      <!-- 07 — VADTD Fan Site -->
       <div class="proj-card reveal" data-cat="dev">
         <div class="proj-header">
-          <span class="proj-num">06</span>
+          <span class="proj-num">07</span>
           <span class="proj-type type-dev">Development</span>
         </div>
         <div class="proj-title">VADTD Fan Site — Secure Full-Stack Web App &amp; GRC</div>
@@ -954,10 +979,10 @@
         </div>
       </div>
 
-      <!-- 07 — NSE-Sentinel -->
+      <!-- 08 — NSE-Sentinel -->
       <div class="proj-card featured reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">07</span>
+          <span class="proj-num">08</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">NSE-Sentinel — Custom Nmap NSE Security Auditing Toolkit</div>
@@ -981,10 +1006,10 @@
             View Demo</button>
         </div>
       </div>
-      <!-- 08 — Web App Hardening (OWASP) -->
+      <!-- 09 — Web App Hardening (OWASP) -->
       <div class="proj-card  featured reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">08</span>
+          <span class="proj-num">09</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">Web App Hardening (OWASP A02)</div>
@@ -1007,10 +1032,10 @@
         </div>
       </div>
 
-      <!-- 09 — Anomalous Access Detection (Medical DB) -->
+      <!-- 10 — Anomalous Access Detection (Medical DB) -->
       <div class="proj-card reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">09</span>
+          <span class="proj-num">10</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">Anomalous Access Detection — Medical DB</div>
@@ -1029,10 +1054,10 @@
         </div>
       </div>
 
-      <!-- 10 — Custom TLS-like Secure Protocol -->
+      <!-- 11 — Custom TLS-like Secure Protocol -->
       <div class="proj-card reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">10</span>
+          <span class="proj-num">11</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">Custom TLS-like Secure Protocol</div>
@@ -1053,10 +1078,10 @@
         </div>
       </div>
 
-      <!-- 11 — SSH Honeypot -->
+      <!-- 12 — SSH Honeypot -->
       <div class="proj-card featured reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">11</span>
+          <span class="proj-num">12</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">SSH Honeypot + Centralized Log Pipeline</div>
@@ -1078,10 +1103,10 @@
         </div>
       </div>
 
-      <!-- 12 — Network Traffic Analysis (Wireshark) -->
+      <!-- 13 — Network Traffic Analysis (Wireshark) -->
       <div class="proj-card reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">12</span>
+          <span class="proj-num">13</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">Network Traffic Analysis (Wireshark)</div>
@@ -1101,10 +1126,10 @@
         </div>
       </div>
 
-      <!-- 13 — Automation & Cybersecurity Scripts -->
+      <!-- 14 — Automation & Cybersecurity Scripts -->
       <div class="proj-card reveal" data-cat="dev">
         <div class="proj-header">
-          <span class="proj-num">13</span>
+          <span class="proj-num">14</span>
           <span class="proj-type type-dev">Development</span>
         </div>
         <div class="proj-title">Automation &amp; Cybersecurity Scripts</div>
@@ -1124,10 +1149,10 @@
         </div>
       </div>
 
-      <!-- 14 — Private Cloud Platform -->
+      <!-- 15 — Private Cloud Platform -->
       <div class="proj-card reveal" data-cat="cloud">
         <div class="proj-header">
-          <span class="proj-num">14</span>
+          <span class="proj-num">15</span>
           <span class="proj-type type-cloud">Cloud / Infra</span>
         </div>
         <div class="proj-title">Private Cloud Platform — Proxmox + Auto-Scaling</div>
@@ -1151,10 +1176,10 @@
         </div>
       </div>
 
-      <!-- 15 — Kaggriculture -->
+      <!-- 16 — Kaggriculture -->
       <div class="proj-card featured reveal" data-cat="ml">
         <div class="proj-header">
-          <span class="proj-num">15</span>
+          <span class="proj-num">16</span>
           <span class="proj-type type-ml">AI / ML</span>
         </div>
         <div class="proj-title">Kaggriculture — Competitive Kaggle Agent</div>
@@ -1179,10 +1204,10 @@
         </div>
       </div>
 
-      <!-- 16 — Data Cleaning & ML Pipeline (Academic Labs) -->
+      <!-- 17 — Data Cleaning & ML Pipeline (Academic Labs) -->
       <div class="proj-card reveal" data-cat="ml">
         <div class="proj-header">
-          <span class="proj-num">16</span>
+          <span class="proj-num">17</span>
           <span class="proj-type type-ml">AI / ML</span>
         </div>
         <div class="proj-title">Data Cleaning &amp; ML Pipeline — Academic Labs</div>
@@ -1202,10 +1227,10 @@
         </div>
       </div>
 
-      <!-- 17 — Tic-Tac-Toe -->
+      <!-- 18 — Tic-Tac-Toe -->
       <div class="proj-card reveal" data-cat="dev">
         <div class="proj-header">
-          <span class="proj-num">17</span>
+          <span class="proj-num">18</span>
           <span class="proj-type type-dev">Development</span>
         </div>
         <div class="proj-title">Tic-Tac-Toe with Score Persistence</div>
@@ -1225,10 +1250,10 @@
         </div>
       </div>
 
-      <!-- 18 — 3D Maze Advanced (Unity V2) -->
+      <!-- 19 — 3D Maze Advanced (Unity V2) -->
       <div class="proj-card reveal" data-cat="game">
         <div class="proj-header">
-          <span class="proj-num">18</span>
+          <span class="proj-num">19</span>
           <span class="proj-type type-game">Game Dev</span>
         </div>
         <div class="proj-title">3D Maze Advanced — Unity V2</div>
@@ -1249,10 +1274,10 @@
         </div>
       </div>
 
-      <!-- 19 — 3D Maze (Unity V1) -->
+      <!-- 20 — 3D Maze (Unity V1) -->
       <div class="proj-card reveal" data-cat="game">
         <div class="proj-header">
-          <span class="proj-num">19</span>
+          <span class="proj-num">20</span>
           <span class="proj-type type-game">Game Dev</span>
         </div>
         <div class="proj-title">3D Maze — Unity V1</div>
