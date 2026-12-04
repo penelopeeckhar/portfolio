@@ -774,7 +774,7 @@
   </div>
 
   <div class="filter-bar">
-    <button class="filter-btn active" onclick="filterProjects('all', this)">All (17)</button>
+    <button class="filter-btn active" onclick="filterProjects('all', this)">All (19)</button>
     <button class="filter-btn" onclick="filterProjects('security', this)">&#128274; Cybersecurity</button>
     <button class="filter-btn" onclick="filterProjects('dev', this)">&#128187; Development</button>
     <button class="filter-btn" onclick="filterProjects('cloud', this)">&#9729;&#65039; Cloud &amp; Infra</button>
@@ -784,10 +784,39 @@
 
   <div class="projects-section">
     <div class="projects-grid">
-      <!-- 01 — AegisCloud -->
-      <div class="proj-card reveal" data-cat="cloud">
+      <!-- 01 — Kubernetes Zero Trust -->
+      <div class="proj-card reveal" data-cat="security">
         <div class="proj-header">
           <span class="proj-num">01</span>
+          <span class="proj-type type-security">Cybersecurity</span>
+        </div>
+        <div class="proj-title">Kubernetes Zero Trust Architecture</div>
+        <div class="proj-desc">Reproducible Zero Trust lab on k3s, built as a two-person DevSecOps project: a
+          three-tier application is attacked from a compromised pod, then hardened layer by layer (RBAC, Cilium
+          NetworkPolicy, Pod Security Admission, Kyverno, Vault + External Secrets Operator, audit logging,
+          encryption at rest, Falco) while four MITRE ATT&amp;CK-mapped scenarios are replayed. Reachable network
+          targets cut from 4 to 1, privileged pods refused, database password no longer readable. My part: threat
+          model, RBAC, network segmentation, admission control, CI and measurement script.</div>
+        <div class="proj-tags">
+          <span class="tag">Zero Trust</span>
+          <span class="tag g">Kubernetes (k3s)</span>
+          <span class="tag p">Cilium / NetworkPolicy</span>
+          <span class="tag b">Kyverno</span>
+          <span class="tag">Vault / ESO</span>
+          <span class="tag p">Falco</span>
+        </div>
+        <div class="proj-actions">
+          <a href="https://github.com/penelopeeckhar/kubernetes-zero-trust-architecture" target="_blank" class="proj-link">View on GitHub →</a>
+          <button class="demo-btn"
+            onclick="openDemo('Kubernetes Zero Trust Architecture', 'https://github.com/penelopeeckhar/kubernetes-zero-trust-architecture')">&#9654;
+            View Demo</button>
+        </div>
+      </div>
+
+      <!-- 02 — AegisCloud -->
+      <div class="proj-card reveal" data-cat="cloud">
+        <div class="proj-header">
+          <span class="proj-num">02</span>
           <span class="proj-type type-cloud">Cloud / Infra</span>
         </div>
         <div class="proj-title">AegisCloud — Cloud Security: DevSecOps &amp; GitOps Laboratory</div>
@@ -812,10 +841,10 @@
         </div>
       </div>
 
-      <!-- 02 — SecureOps Shield -->
-      <div class="proj-card featured reveal" data-cat="security">
+      <!-- 03 — SecureOps Shield -->
+      <div class="proj-card reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">02</span>
+          <span class="proj-num">03</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">SecureOps Shield — DevSecOps Security Pipeline</div>
@@ -841,10 +870,10 @@
             View Demo</button>
         </div>
       </div>
-      <!-- 03 — MedSecureGateway -->
+      <!-- 04 — MedSecureGateway -->
       <div class="proj-card reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">03</span>
+          <span class="proj-num">04</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">MedSecureGateway — Email Security Gateway for Healthcare</div>
@@ -871,10 +900,10 @@
         </div>
       </div>
 
-      <!-- 04 — MITRE ATT&CK Simulation Platform -->
+      <!-- 05 — MITRE ATT&CK Simulation Platform -->
       <div class="proj-card reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">04</span>
+          <span class="proj-num">05</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">MITRE ATT&amp;CK Simulation Platform</div>
@@ -898,10 +927,37 @@
         </div>
       </div>
 
-      <!-- 05 — NSE-Sentinel -->
+      <!-- 06 — VADTD Fan Site -->
+      <div class="proj-card reveal" data-cat="dev">
+        <div class="proj-header">
+          <span class="proj-num">06</span>
+          <span class="proj-type type-dev">Development</span>
+        </div>
+        <div class="proj-title">VADTD Fan Site — Secure Full-Stack Web App &amp; GRC</div>
+        <div class="proj-desc">Full-stack web application deployed online (Cloudflare Pages + Express 5 / SQLite):
+          member accounts with password, Google or Facebook login, TOTP MFA, community pages, AI character chat, a
+          6-chapter visual novel game, six languages and a security admin console with KPI / KRI dashboards and an
+          audit log. Run as a real information system with a risk register, security controls, compliance (Law
+          09-08, GDPR) and BIA / business continuity / disaster recovery plans. Source code is private; the GRC
+          documentation is public.</div>
+        <div class="proj-tags">
+          <span class="tag b">Full-Stack</span>
+          <span class="tag g">Express / SQLite</span>
+          <span class="tag p">MFA / OAuth</span>
+          <span class="tag">Web Security</span>
+          <span class="tag p">GRC</span>
+          <span class="tag b">Cloudflare</span>
+        </div>
+        <div class="proj-actions">
+          <a href="https://github.com/penelopeeckhar/vadtd-fan-site-grc" target="_blank" class="proj-link">GRC docs on GitHub →</a>
+          <a href="https://vadtd-fan.pages.dev" target="_blank" class="proj-link">Live site →</a>
+        </div>
+      </div>
+
+      <!-- 07 — NSE-Sentinel -->
       <div class="proj-card featured reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">05</span>
+          <span class="proj-num">07</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">NSE-Sentinel — Custom Nmap NSE Security Auditing Toolkit</div>
@@ -925,10 +981,10 @@
             View Demo</button>
         </div>
       </div>
-      <!-- 06 — Web App Hardening (OWASP) -->
+      <!-- 08 — Web App Hardening (OWASP) -->
       <div class="proj-card  featured reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">06</span>
+          <span class="proj-num">08</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">Web App Hardening (OWASP A02)</div>
@@ -951,10 +1007,10 @@
         </div>
       </div>
 
-      <!-- 07 — Anomalous Access Detection (Medical DB) -->
+      <!-- 09 — Anomalous Access Detection (Medical DB) -->
       <div class="proj-card reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">07</span>
+          <span class="proj-num">09</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">Anomalous Access Detection — Medical DB</div>
@@ -973,10 +1029,10 @@
         </div>
       </div>
 
-      <!-- 08 — Custom TLS-like Secure Protocol -->
+      <!-- 10 — Custom TLS-like Secure Protocol -->
       <div class="proj-card reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">08</span>
+          <span class="proj-num">10</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">Custom TLS-like Secure Protocol</div>
@@ -997,10 +1053,10 @@
         </div>
       </div>
 
-      <!-- 09 — SSH Honeypot -->
+      <!-- 11 — SSH Honeypot -->
       <div class="proj-card featured reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">09</span>
+          <span class="proj-num">11</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">SSH Honeypot + Centralized Log Pipeline</div>
@@ -1022,10 +1078,10 @@
         </div>
       </div>
 
-      <!-- 10 — Network Traffic Analysis (Wireshark) -->
+      <!-- 12 — Network Traffic Analysis (Wireshark) -->
       <div class="proj-card reveal" data-cat="security">
         <div class="proj-header">
-          <span class="proj-num">10</span>
+          <span class="proj-num">12</span>
           <span class="proj-type type-security">Cybersecurity</span>
         </div>
         <div class="proj-title">Network Traffic Analysis (Wireshark)</div>
@@ -1045,10 +1101,10 @@
         </div>
       </div>
 
-      <!-- 11 — Automation & Cybersecurity Scripts -->
+      <!-- 13 — Automation & Cybersecurity Scripts -->
       <div class="proj-card reveal" data-cat="dev">
         <div class="proj-header">
-          <span class="proj-num">11</span>
+          <span class="proj-num">13</span>
           <span class="proj-type type-dev">Development</span>
         </div>
         <div class="proj-title">Automation &amp; Cybersecurity Scripts</div>
@@ -1068,10 +1124,10 @@
         </div>
       </div>
 
-      <!-- 12 — Private Cloud Platform -->
+      <!-- 14 — Private Cloud Platform -->
       <div class="proj-card reveal" data-cat="cloud">
         <div class="proj-header">
-          <span class="proj-num">12</span>
+          <span class="proj-num">14</span>
           <span class="proj-type type-cloud">Cloud / Infra</span>
         </div>
         <div class="proj-title">Private Cloud Platform — Proxmox + Auto-Scaling</div>
@@ -1095,10 +1151,10 @@
         </div>
       </div>
 
-      <!-- 13 — Kaggriculture -->
+      <!-- 15 — Kaggriculture -->
       <div class="proj-card featured reveal" data-cat="ml">
         <div class="proj-header">
-          <span class="proj-num">13</span>
+          <span class="proj-num">15</span>
           <span class="proj-type type-ml">AI / ML</span>
         </div>
         <div class="proj-title">Kaggriculture — Competitive Kaggle Agent</div>
@@ -1123,10 +1179,10 @@
         </div>
       </div>
 
-      <!-- 14 — Data Cleaning & ML Pipeline (Academic Labs) -->
+      <!-- 16 — Data Cleaning & ML Pipeline (Academic Labs) -->
       <div class="proj-card reveal" data-cat="ml">
         <div class="proj-header">
-          <span class="proj-num">14</span>
+          <span class="proj-num">16</span>
           <span class="proj-type type-ml">AI / ML</span>
         </div>
         <div class="proj-title">Data Cleaning &amp; ML Pipeline — Academic Labs</div>
@@ -1146,10 +1202,10 @@
         </div>
       </div>
 
-      <!-- 15 — Tic-Tac-Toe -->
+      <!-- 17 — Tic-Tac-Toe -->
       <div class="proj-card reveal" data-cat="dev">
         <div class="proj-header">
-          <span class="proj-num">15</span>
+          <span class="proj-num">17</span>
           <span class="proj-type type-dev">Development</span>
         </div>
         <div class="proj-title">Tic-Tac-Toe with Score Persistence</div>
@@ -1169,10 +1225,10 @@
         </div>
       </div>
 
-      <!-- 16 — 3D Maze Advanced (Unity V2) -->
+      <!-- 18 — 3D Maze Advanced (Unity V2) -->
       <div class="proj-card reveal" data-cat="game">
         <div class="proj-header">
-          <span class="proj-num">16</span>
+          <span class="proj-num">18</span>
           <span class="proj-type type-game">Game Dev</span>
         </div>
         <div class="proj-title">3D Maze Advanced — Unity V2</div>
@@ -1193,10 +1249,10 @@
         </div>
       </div>
 
-      <!-- 17 — 3D Maze (Unity V1) -->
+      <!-- 19 — 3D Maze (Unity V1) -->
       <div class="proj-card reveal" data-cat="game">
         <div class="proj-header">
-          <span class="proj-num">17</span>
+          <span class="proj-num">19</span>
           <span class="proj-type type-game">Game Dev</span>
         </div>
         <div class="proj-title">3D Maze — Unity V1</div>
@@ -1262,6 +1318,9 @@
 
     // Toutes les clés utilisent & (pas &amp;) — la recherche est normalisée dans openDemo
     const DEMO_VIDEOS = {
+      'Kubernetes Zero Trust Architecture': [
+        { label: 'Démonstration Kubernetes Zero Trust :', src: 'https://drive.google.com/file/d/1gj5EWyhtxk6pGZi1-1RBWAKOx2ShKWZ_/view?usp=drive_link' }
+      ],
       'AegisCloud — Cloud Security: DevSecOps & GitOps Laboratory': [
         { label: 'Démonstration AegisCloud :', src: 'https://drive.google.com/file/d/1Ucovjo5usvG40H-y0I6yyVqeN_-L33oG/view?usp=drive_link' }
       ],
